@@ -1,0 +1,40 @@
+{
+  "organization": "tejaromalius-contributes",
+  "name": "CONTRIBUTES",
+  "division": "02",
+  "max_cards": 8,
+  "featured_names": [
+    "Adaptive-Tab-Bar-Colour-Asus-Edition"
+  ],
+  "colors": {
+    "bg": "#130d0c",
+    "bg2": "#241716",
+    "surface": "#31201c",
+    "raised": "#4f3027",
+    "brass": "#d4ab78",
+    "bronze": "#8b5236",
+    "copper": "#b26f4a",
+    "oxblood": "#6f1f2d",
+    "crimson": "#a34b53",
+    "bone": "#ead8c5",
+    "parchment": "#cbb49f",
+    "ash": "#a58a7c",
+    "line": "#755345",
+    "ink": "#1e1211",
+    "accent": "#c56e6b"
+  },
+  "brand": {
+    "kicker": "// TEJAROMALIUS / DIVISION 02",
+    "name": "CONTRIBUTES",
+    "deck": "02",
+    "domain": "THE ALLIANCE CHAMBER",
+    "tagline": "GOOD WORK IS SHARED WORK.",
+    "voice": "ALLIANCE / RESPECT / CRAFT",
+    "trinity": [
+      "CONNECT",
+      "CONTRIBUTE",
+      "BUILD"
+    ],
+    "accent": "#c56e6b"
+  }
+}
