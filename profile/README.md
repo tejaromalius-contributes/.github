@@ -8,7 +8,7 @@
 
 **Contributes** · Patches and collaborative open-source work.
 
-[Tejaromalius](https://github.com/Tejaromalius) · [Labs](https://github.com/tejaromalius-labs) · [Snax](https://github.com/tejaromalius-snax) · [All Repositories](https://github.com/tejaromalius-contributes?tab=repositories)
+[Tejaromalius](https://github.com/Tejaromalius) · [Labs](https://github.com/tejaromalius-labs) · [Snax](https://github.com/tejaromalius-snax)
 
 #### [`CONTRIBUTES · OPEN SOURCE`](https://github.com/tejaromalius-contributes)
 
