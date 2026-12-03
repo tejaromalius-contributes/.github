@@ -4,12 +4,13 @@
 
 </div>
 
-<sub><code>MANIFEST</code></sub>
+#### `MANIFEST`
 
-**Contributes** · Patches and collaborative open-source work.<br />
-<sub><a href="https://github.com/Tejaromalius">Tejaromalius</a> · <a href="https://github.com/tejaromalius-labs">Labs</a> · <a href="https://github.com/tejaromalius-snax">Snax</a> · <a href="https://github.com/tejaromalius-contributes?tab=repositories">All Repositories</a></sub>
+**Contributes** · Patches and collaborative open-source work.
 
-<sub><a href="https://github.com/tejaromalius-contributes"><code>CONTRIBUTES · OPEN SOURCE</code></a></sub>
+[Tejaromalius](https://github.com/Tejaromalius) · [Labs](https://github.com/tejaromalius-labs) · [Snax](https://github.com/tejaromalius-snax) · [All Repositories](https://github.com/tejaromalius-contributes?tab=repositories)
+
+#### [`CONTRIBUTES · OPEN SOURCE`](https://github.com/tejaromalius-contributes)
 
 <!-- REPOSITORY_REGISTRY:START -->
 <table><tbody>
